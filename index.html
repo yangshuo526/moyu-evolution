@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>摸鱼进化论 0.1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game">
+    <section class="hero">
+      <p class="tag">AI 副业生存小游戏</p>
+      <h1>摸鱼进化论</h1>
+      <p class="desc">在绩效、精力和快乐之间求生，偷偷学习 AI，让副业收入超过工资。</p>
+    </section>
+
+    <section class="panel stats">
+      <div>
+        <span>第</span>
+        <strong id="day">1</strong>
+        <span>天</span>
+      </div>
+      <div>
+        <span>工资</span>
+        <strong id="salary">3000</strong>
+      </div>
+      <div>
+        <span>副业收入</span>
+        <strong id="sideIncome">0</strong>
+      </div>
+      <div>
+        <span>AI 技能</span>
+        <strong id="aiSkill">0</strong>
+      </div>
+      <div>
+        <span>绩效</span>
+        <strong id="performance">80</strong>
+      </div>
+      <div>
+        <span>精力</span>
+        <strong id="energy">80</strong>
+      </div>
+      <div>
+        <span>快乐</span>
+        <strong id="happiness">60</strong>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>今日行动</h2>
+      <div class="actions">
+        <button id="workBtn">认真工作</button>
+        <button id="learnBtn">偷偷学 AI</button>
+        <button id="restBtn">摸鱼放松</button>
+        <button id="clearSaveBtn">清除存档</button>
+      </div>
+    </section>
+
+<section class="panel choice hidden" id="choicePanel">
+  <h2 id="choiceTitle">突发事件</h2>
+  <p id="choiceText"></p>
+  <div class="actions">
+    <button id="choiceA"></button>
+    <button id="choiceB"></button>
+  </div>
+</section>
+
+    <section class="panel">
+      <h2>状态日志</h2>
+      <div id="log" class="log">第 1 天开始。你坐在工位上，决定悄悄改变人生。</div>
+    </section>
+
+    <section class="panel ending hidden" id="ending">
+  <h2 id="endingTitle"></h2>
+  <p id="endingText"></p>
+  <div class="actions">
+    <button id="shareBtn">复制结局文案</button>
+    <button id="restartBtn">重新开始</button>
+  </div>
+</section>
+
+  <section class="panel">
+  <h2>结局图鉴</h2>
+  <div id="endingCollection" class="collection"></div>
+</section>
+
+  <script src="script.js"></script>
+</body>
+</html>
